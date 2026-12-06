@@ -1,4 +1,4 @@
-CEBRA_VERSION := 0.6.1
+CEBRA_VERSION := 0.7.0
 
 dist:
 	python3 -m pip install virtualenv
