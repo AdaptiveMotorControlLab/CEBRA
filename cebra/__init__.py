@@ -67,7 +67,7 @@ except (ImportError, NameError):
 
 import cebra.integrations.sklearn as sklearn
 
-__version__ = "0.6.1"
+__version__ = "0.7.0"
 __all__ = ["CEBRA", "DCL"]
 __allow_lazy_imports = False
 __lazy_imports = {}
